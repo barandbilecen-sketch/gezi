@@ -1,0 +1,1 @@
+{"name": "Turizm Gezi Platformu", "short_name": "Gezi", "start_url": "./", "display": "standalone", "background_color": "#04182b", "theme_color": "#04182b", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}

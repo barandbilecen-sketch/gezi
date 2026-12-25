@@ -1,0 +1,2 @@
+# gezi
+Turizm Gezi Platformu
